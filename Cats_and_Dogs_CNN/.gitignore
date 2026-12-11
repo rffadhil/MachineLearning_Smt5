@@ -1,0 +1,8 @@
+# Kaggle credentials
+kaggle.json
+.kaggle/
+
+# Dataset and model artifacts (keep large generated files out of Git)
+cat-and-dog/
+*.keras
+*.h5

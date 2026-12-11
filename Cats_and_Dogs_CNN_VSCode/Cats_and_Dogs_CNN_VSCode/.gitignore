@@ -1,0 +1,19 @@
+# Python virtual environment
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Dataset and downloaded archives
+data/*
+!data/.gitkeep
+*.zip
+
+# Trained model files
+models/*
+!models/.gitkeep
+*.keras
+*.h5
+
+# Local secrets
+kaggle.json
